@@ -1,16 +1,16 @@
 import { ChevronDown } from 'lucide-react';
+import BgImage from '../assets/hero_coffee.png'
 
 const Hero = () => {
     return (
         <section id="home" className="relative flex items-center justify-center h-screen">
             {/* Background Image */}
             <div
-                className="absolute inset-0 bg-fixed bg-center bg-no-repeat bg-cover"
-                style={{
-                    backgroundImage: 'url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&q=80")',
-                }}
-            >
-                {/* Dark Overlay */}
+                className="absolute inset-0 bg-fixed bg-center bg-no-repeat bg-cover"   >
+                 <img src={BgImage} 
+                 alt="HeroImage" 
+                 className="object-cover w-full h-full" />
+               
                 <div className="absolute inset-0 bg-black/50" />
             </div>
 
