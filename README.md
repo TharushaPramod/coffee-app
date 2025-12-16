@@ -1,42 +1,71 @@
 # Bean & Brew - Coffee Shop Website ☕
 
-A fully responsive, static frontend website for a Coffee Shop built using **React.js** and **Tailwind CSS**. This project showcases the shop's menu, services, ambiance, and facilitates orders via a WhatsApp integration.
+A fully responsive, static frontend website for "Bean & Brew" coffee shop, built using **React.js** and **Tailwind CSS**. This project showcases the shop's menu, ambiance, and services, and features a functional WhatsApp ordering system.
 
-## 📋 Project Assignment
-[cite_start]This project was created as part of the **Frontend Internship Assignment**[cite: 1].
-[cite_start]**Objective:** Design a static React-based Coffee Shop website with specific sections and a functional WhatsApp ordering system[cite: 4, 39].
+![Bean & Brew Hero Section](./src/assets/herosection.jpg)
 
-## 🚀 Features
 
-* [cite_start]**Responsive Design:** Fully optimized for Desktop, Tablet, and Mobile devices[cite: 46].
-* [cite_start]**Hero Section:** immersive background with a welcoming tagline[cite: 8, 11].
-* [cite_start]**Menu Showcase:** Display of coffee and pastry items with images, descriptions, and prices[cite: 16, 17].
-* [cite_start]**Services:** Highlights amenities like Dine-in, Takeaway, and Wi-Fi[cite: 22, 25].
-* [cite_start]**Image Gallery:** A curated grid of high-quality images[cite: 31, 33].
-* [cite_start]**WhatsApp Ordering System:** Users can fill out a form (Name, Item, Quantity) which opens a pre-filled WhatsApp message to the shop owner[cite: 5, 40, 41].
-* [cite_start]**Contact Info:** Includes Google Map embed, address, phone, and email details[cite: 34, 38].
-* **Routing:** Seamless page navigation using `react-router-dom`.
+## 📋 Project Overview
+This project was created as part of the **Frontend Internship Assignment**.
+**Objective:** Design a static React-based website that demonstrates frontend skills, UI/UX sense, and responsiveness without a backend.
+
+### 🚀 Key Features
+* **Responsive Design:** Fully optimized layout for Desktop, Tablet, and Mobile screens.
+* **Hero Section:** immersive full-screen background with a welcoming tagline and call-to-action buttons.
+* **Menu Showcase:** Interactive grid displaying coffee and pastry items with zoom effects.
+* **Services:** Highlights amenities like Dine-in, Takeaway, and Wi-Fi.
+* **Gallery:** A visual grid of the coffee shop's atmosphere.
+* **WhatsApp Ordering System:** A custom form where users input their Name, Order Item, and Quantity. Submitting the form opens a pre-filled WhatsApp message to the shop owner.
+* **Navigation:** Seamless multi-page routing using `react-router-dom`.
 
 ## 🛠️ Tech Stack
+* **Framework:** [React.js](https://react.dev/)
+* **Build Tool:** [Vite](https://vitejs.dev/)
+* **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+* **Routing:** [React Router DOM](https://reactrouter.com/)
+* **Icons:** [Lucide React](https://lucide.dev/)
 
-* [cite_start]**Frontend Library:** React.js [cite: 43]
-* [cite_start]**Styling:** Tailwind CSS [cite: 44]
-* **Routing:** React Router DOM
-* **Icons:** Lucide React
-* **Build Tool:** Vite
-
-## 📂 Folder Structure
-[cite_start]The project follows an organized folder structure[cite: 58]:
+## 📂 Project Structure
+The project follows a component-based architecture organized as follows:
 
 ```text
-src/
-├── assets/         # Images (Hero, Menu items, Gallery)
-├── components/     # Reusable components (Navbar, Footer, MenuGrid)
-├── Pages/          # Individual Page components
-│   ├── About.jsx
-│   ├── Contact.jsx
-│   ├── Gallery.jsx
-│   ├── Menu.jsx
-│   └── Services.jsx
-├── App.jsx         # Main application routing
-└── main.jsx        # Entry point
+coffee-app/
+├── public/
+├── src/
+│   ├── assets/             # Images (Hero, Menu items, Gallery)
+│   ├── components/         # Reusable UI Components
+│   │   ├── Hero.jsx
+│   │   ├── MenuGrid.jsx
+│   │   └── Navbar.jsx
+│   ├── Pages/              # Page Views
+│   │   ├── About.jsx
+│   │   ├── Contact.jsx    
+│   │   ├── Footer.jsx
+│   │   ├── Gallery.jsx
+│   │   ├── Menu.jsx
+│   │   └── Services.jsx
+│   ├── App.jsx             # Main Routing Layout
+│   ├── main.jsx            # Entry Point
+│   └── index.css           # Tailwind Imports
+├── index.html
+├── package.json
+├── tailwind.config.js
+└── vite.config.js
+
+
+
+## ▶️ Run Locally
+
+1. Clone the repo
+   ```bash
+   git clone https://github.com/TharushaPramod/coffee-app.git
+
+2. cd coffee-app
+
+3. npm install
+
+4. npm start
+
+## ▶️ Live Demo Video Link 
+
+https://drive.google.com/file/d/1AsYQO72Tf78vTHmhU4Jj-feM0chFFFjU/view?usp=drive_link
