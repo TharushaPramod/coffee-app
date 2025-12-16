@@ -7,7 +7,7 @@ const Hero = () => {
         <section id="home" className="relative flex items-center h-screen">
             {/* Background Image */}
             <div
-                className="absolute inset-0 bg-fixed bg-center bg-no-repeat bg-cover"   >
+                className="absolute inset-0 "   >
                  <img src={BgImage} 
                  alt="HeroImage" 
                  className="object-cover w-full h-full" />
@@ -16,8 +16,8 @@ const Hero = () => {
             </div>
 
             {/* Content */}
-          <div className="container relative z-10 w-full px-6 mx-auto">
-            <div className="max-w-3xl pl-10 mt-20 text-left">
+          <div className="container relative z-10 w-full px-4 mx-auto md:px-6">
+            <div className="max-w-3xl text-center md:mt-20 md:pl-10 md:text-left">
                 <span className="block mb-4 text-xl font-medium tracking-wider text-coffee-300 md:text-2xl">
                     WELCOME TO BEAN & BREW
                 </span>
@@ -32,13 +32,13 @@ const Hero = () => {
 
                 <div className="flex flex-col justify-start gap-4 sm:flex-row">
                     <a
-                        href="#menu"
+                        href="/menu"
                         className="px-8 py-4 font-semibold text-white transition-all transform rounded-full bg-coffee-600 hover:bg-coffee-700 hover:scale-105"
                     >
                         View Menu
                     </a>
                     <a
-                        href="#about"
+                        href="/about"
                         className="px-8 py-4 font-semibold text-white transition-all transform bg-transparent border-2 border-white rounded-full hover:bg-white hover:text-coffee-900 hover:scale-105"
                     >
                         Our Story
