@@ -25,8 +25,7 @@ This project was created as part of the **Frontend Internship Assignment**.
 * **Routing:** [React Router DOM](https://reactrouter.com/)
 * **Icons:** [Lucide React](https://lucide.dev/)
 
-## 📂 Project Structure
-The project follows a component-based architecture organized as follows:
+
 
 ```text
 coffee-app/
@@ -51,9 +50,7 @@ coffee-app/
 ├── package.json
 ├── tailwind.config.js
 └── vite.config.js
-
-
-
+```
 ## ▶️ Run Locally
 
 1. Clone the repo
@@ -69,3 +66,6 @@ coffee-app/
 ## ▶️ Live Demo Video Link 
 
 https://drive.google.com/file/d/1AsYQO72Tf78vTHmhU4Jj-feM0chFFFjU/view?usp=drive_link
+
+
+
