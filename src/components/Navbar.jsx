@@ -14,50 +14,61 @@ const Navbar = () => {
     ];
 
     return (
-        <nav className="fixed z-50 w-full py-4 bg-white shadow-md ">
+        
+        <nav className="fixed z-50 w-full py-4 transition-all duration-300 border-b shadow-lg bg-stone-900/95 backdrop-blur-sm border-stone-800">
             <div className="container flex items-center justify-between px-6 mx-auto">
-                <a href="#" className="flex items-center gap-2 font-serif text-2xl font-bold text-coffee-800">
-                    <Coffee className="w-8 h-8 text-coffee-600" />
+                
+               
+                <a href="#" className="flex items-center flex-none gap-2 font-serif text-2xl font-bold text-white transition-transform hover:scale-105">
+                
+                    <Coffee className="w-8 h-8 text-coffee-500" />
                     <span>Bean & Brew</span>
                 </a>
 
-                {/* Desktop Menu */}
-                <div className="items-center hidden space-x-8 md:flex">
+                {/* Desktop Menu Links */}
+                <div className="items-center justify-center flex-1 hidden space-x-10 md:flex">
                     {navLinks.map((link) => (
                         <a
                             key={link.name}
                             href={link.href}
-                            className="font-medium transition-colors text-stone-700 hover:text-brown-700"
+                            // Text color: Soft Gray -> Turns White on Hover
+                            className="text-sm font-medium tracking-wide transition-colors text-stone-300 hover:text-white hover:scale-110 decoration-coffee-500 decoration-2 underline-offset-4"
                         >
                             {link.name}
                         </a>
                     ))}
+                </div>
+
+                {/* Right Side Actions */}
+                <div className="flex items-center flex-none gap-4">
+                    {/* Desktop Order Button */}
                     <a
                         href="#contact"
-                        className="px-6 py-2 text-white transition-colors rounded-full bg-coffee-600 hover:bg-coffee-700"
+                        // Button: Coffee Color background
+                        className="hidden px-6 py-2.5 text-sm font-semibold text-white transition-all transform rounded-full bg-coffee-600 hover:bg-coffee-700 hover:shadow-coffee-900/50 hover:shadow-lg md:block"
                     >
                         Order Now
                     </a>
-                </div>
 
-                {/* Mobile Menu Button */}
-                <button
-                    className="md:hidden text-stone-700 hover:text-coffee-600"
-                    onClick={() => setIsOpen(!isOpen)}
-                >
-                    {isOpen ? <X size={28} /> : <Menu size={28} />}
-                </button>
+                    {/* Mobile Menu Button (Hamburger) */}
+                    <button
+                        className="text-stone-300 hover:text-white md:hidden"
+                        onClick={() => setIsOpen(!isOpen)}
+                    >
+                        {isOpen ? <X size={28} /> : <Menu size={28} />}
+                    </button>
+                </div>
             </div>
 
-            {/* Mobile Menu Overlay  */}
+            {/* Mobile Menu Overlay */}
             {isOpen && (
-                <div className="bg-white border-t md:hidden border-stone-100">
-                    <div className="container flex flex-col px-6 py-4 mx-auto space-y-4">
+                <div className="absolute left-0 w-full border-t bg-stone-900 border-stone-800 md:hidden">
+                    <div className="container flex flex-col px-6 py-6 mx-auto space-y-4 shadow-2xl">
                         {navLinks.map((link) => (
                             <a
                                 key={link.name}
                                 href={link.href}
-                                className="block font-medium text-stone-700 hover:text-coffee-600"
+                                className="block text-lg font-medium text-stone-300 hover:text-coffee-400"
                                 onClick={() => setIsOpen(false)}
                             >
                                 {link.name}
@@ -65,7 +76,7 @@ const Navbar = () => {
                         ))}
                         <a
                             href="#contact"
-                            className="inline-block px-6 py-2 text-center text-white transition-colors rounded-full bg-coffee-600 hover:bg-coffee-700"
+                            className="inline-block w-full px-6 py-3 text-center text-white transition-colors rounded-lg bg-coffee-600 hover:bg-coffee-700"
                             onClick={() => setIsOpen(false)}
                         >
                             Order Now
