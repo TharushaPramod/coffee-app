@@ -1,9 +1,9 @@
-import BgImage from '../assets/hero_coffee.png'
+import BgImage from '../assets/about.jpg'
 
 const About = () => {
     return (
-        <section id="about" className='flex items-center min-h-screen py-20 bg-coffee-50' >
-            <div className="container px-6 mx-auto">
+        <section id="about" className='flex items-center min-h-screen py-20 bg-coffee-50 md:p-20' >
+            <div className="container px-6 pt-16 mx-auto">
                 <div className="flex flex-col items-center gap-12 md:flex-row">
 
                    
@@ -19,9 +19,7 @@ const About = () => {
 
                   
                     <div className="space-y-6 md:w-1/2">
-                        <span className="text-sm font-semibold tracking-wider uppercase text-coffee-600">
-                            About Us
-                        </span>
+                        
                         <h2 className="font-serif text-4xl font-bold text-stone-800">
                             More Than Just a Coffee Shop
                         </h2>
