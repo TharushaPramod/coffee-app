@@ -14,27 +14,27 @@ const Navbar = () => {
     ];
 
     return (
-        <nav className="fixed w-full z-50 bg-white shadow-md py-4 ">
-            <div className="container mx-auto px-6 flex justify-between items-center">
-                <a href="#" className="flex items-center gap-2 text-2xl font-serif font-bold text-coffee-800">
+        <nav className="fixed z-50 w-full py-4 bg-white shadow-md ">
+            <div className="container flex items-center justify-between px-6 mx-auto">
+                <a href="#" className="flex items-center gap-2 font-serif text-2xl font-bold text-coffee-800">
                     <Coffee className="w-8 h-8 text-coffee-600" />
                     <span>Bean & Brew</span>
                 </a>
 
                 {/* Desktop Menu */}
-                <div className="hidden md:flex items-center space-x-8">
+                <div className="items-center hidden space-x-8 md:flex">
                     {navLinks.map((link) => (
                         <a
                             key={link.name}
                             href={link.href}
-                            className="text-stone-700 hover:text-brown-700 font-medium transition-colors"
+                            className="font-medium transition-colors text-stone-700 hover:text-brown-700"
                         >
                             {link.name}
                         </a>
                     ))}
                     <a
                         href="#contact"
-                        className="bg-coffee-600 text-white px-6 py-2 rounded-full hover:bg-coffee-700 transition-colors"
+                        className="px-6 py-2 text-white transition-colors rounded-full bg-coffee-600 hover:bg-coffee-700"
                     >
                         Order Now
                     </a>
@@ -51,13 +51,13 @@ const Navbar = () => {
 
             {/* Mobile Menu Overlay  */}
             {isOpen && (
-                <div className="md:hidden bg-white border-t border-stone-100">
-                    <div className="container mx-auto px-6 py-4 flex flex-col space-y-4">
+                <div className="bg-white border-t md:hidden border-stone-100">
+                    <div className="container flex flex-col px-6 py-4 mx-auto space-y-4">
                         {navLinks.map((link) => (
                             <a
                                 key={link.name}
                                 href={link.href}
-                                className="text-stone-700 hover:text-coffee-600 font-medium block"
+                                className="block font-medium text-stone-700 hover:text-coffee-600"
                                 onClick={() => setIsOpen(false)}
                             >
                                 {link.name}
@@ -65,7 +65,7 @@ const Navbar = () => {
                         ))}
                         <a
                             href="#contact"
-                            className="bg-coffee-600 text-white px-6 py-2 rounded-full hover:bg-coffee-700 transition-colors inline-block text-center"
+                            className="inline-block px-6 py-2 text-center text-white transition-colors rounded-full bg-coffee-600 hover:bg-coffee-700"
                             onClick={() => setIsOpen(false)}
                         >
                             Order Now
