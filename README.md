@@ -2,9 +2,6 @@
 
 A fully responsive, static frontend website for "Bean & Brew" coffee shop, built using **React.js** and **Tailwind CSS**. This project showcases the shop's menu, ambiance, and services, and features a functional WhatsApp ordering system.
 
-![Bean & Brew Hero Section](./src/assets/herosection.jpg)
-
-
 ## 📋 Project Overview
 This project was created as part of the **Frontend Internship Assignment**.
 **Objective:** Design a static React-based website that demonstrates frontend skills, UI/UX sense, and responsiveness without a backend.
@@ -61,11 +58,11 @@ coffee-app/
 
 3. npm install
 
-4. npm start
+4. npm run dev
 
 ## ▶️ Live Demo Video Link 
 
-https://drive.google.com/file/d/1AsYQO72Tf78vTHmhU4Jj-feM0chFFFjU/view?usp=drive_link
+https://drive.google.com/file/d/1dko2QuYqhXGsxN2DgSIKfxr8Ss7LQqnr/view?usp=drive_link
 
 
 
