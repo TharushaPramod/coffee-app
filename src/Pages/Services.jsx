@@ -19,13 +19,13 @@ const Services = () => {
             description: 'In a rush? Order ahead via our app or grab a quick cup from our express counter to fuel your day.',
             image: TakeAway,
             alt: 'Takeaway coffee cup',
+        },  {
+            title: 'Free Wi-Fi',
+            description: 'High-speed internet access for all our customers.',
+            image: Wifi,
+            alt: 'Free Wi-Fi',
         },
-        {
-            title: 'Event Hosting',
-            description: 'Host your meetings, book clubs, or small gatherings in our private seating area designed for community.',
-            image: Event,
-            alt: 'People meeting in coffee shop',
-        },
+       
         {
             title: 'Work & Study',
             description: 'Quiet tables with power outlets, perfect for remote work or studying.',
@@ -38,12 +38,13 @@ const Services = () => {
             image: Music,
             alt: 'Live Music',
         },
-        {
-            title: 'Free Wi-Fi',
-            description: 'High-speed internet access for all our customers.',
-            image: Wifi,
-            alt: 'Free Wi-Fi',
+         {
+            title: 'Event Hosting',
+            description: 'Host your meetings, book clubs, or small gatherings in our private seating area designed for community.',
+            image: Event,
+            alt: 'People meeting in coffee shop',
         },
+      
     ];
 
     return (
